@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Año Nuevo, mi princesita ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Estrellas de fondo -->
+  <canvas id="estrellas"></canvas>
+
+  <!-- PORTADA -->
+  <section class="portada" id="portada">
+    <div class="portada-contenido">
+      <p class="etiqueta">✨ 31 de diciembre ✨</p>
+      <h1 class="titulo-script">Feliz Año Nuevo,<br>mi princesita</h1>
+      <p class="subtitulo">Mi mor, mi Yuli, mi corazón…<br>te hice este pequeño mundo solo para vos.</p>
+      <div class="escaner" id="escaner">
+        <p class="escaner-titulo">👇 Poné tu pulgar y no lo sueltes</p>
+        <div class="huella-wrap" id="huellaWrap">
+          <svg viewBox="0 0 120 120" class="huella-svg">
+            <circle class="anillo-bg" cx="60" cy="60" r="54"></circle>
+            <circle class="anillo-prog" id="anilloProg" cx="60" cy="60" r="54"></circle>
+            <g class="huella-lineas" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+              <path d="M42 76 C38 62, 40 46, 53 41 C66 36, 80 46, 78 62 C77 70, 76 76, 77 82"/>
+              <path d="M47 79 C44 67, 46 51, 56 47 C67 43, 74 52, 73 63 C72 71, 71 76, 72 81"/>
+              <path d="M53 80 C50 70, 52 56, 59 54 C65 52, 68 59, 67 67 C66 73, 66 77, 67 80"/>
+              <path d="M58 80 C56 71, 57 62, 60 61 C63 61, 63 67, 62 76"/>
+              <path d="M36 70 C32 55, 36 40, 50 34"/>
+            </g>
+          </svg>
+          <div class="porcentaje" id="porcentaje">100%</div>
+        </div>
+        <p class="estado-escaner" id="estadoEscaner">Escaneo de identidad para mi princesita</p>
+      </div>
+
+      <div class="notificacion oculto" id="notificacion">
+        <div class="notif-top">
+          <span class="notif-icono">💛</span>
+          <span class="notif-app">MENSAJE DEL AMOR DE TU VIDA</span>
+          <span class="notif-hora">ahora</span>
+        </div>
+        <p class="notif-titulo">Identidad confirmada: sos mi Yuli ✔</p>
+        <p class="notif-cuerpo">“Mi princesita: tengo algo preparado para vos… un pequeño mundo con nuestras fotos, nuestras fechas y todo lo que te debo. Feliz año nuevo, mi corazón.”</p>
+        <button class="btn-dorado" id="btnAbrir">Abrir tu mensaje 💌</button>
+        <p class="mini">(subí el volumen, tiene musiquita 🎵)</p>
+      </div>
+    </div>
+    <div class="girasoles-flotando">🌻 🌻 🌻 🌻 🌻 🌻</div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <main id="contenido" class="oculto">
+
+    <button id="btnMusica" class="btn-flotante" title="Música">🎵</button>
+
+    <!-- NUESTRA HISTORIA -->
+    <section class="seccion reveal">
+      <h2 class="titulo-seccion">Nuestra historia 💫</h2>
+      <p class="texto-centro suave">Todo empezó mucho antes del 05/05…</p>
+      <div class="linea-tiempo">
+        <div class="hito">
+          <span class="fecha">Estudiantina 2024</span>
+          <h3>Miss Elegancia 👑</h3>
+          <p>Nos hicimos más cercanos siendo casi algo. Ganamos juntos y yo gané algo mucho más grande: vos.</p>
+        </div>
+        <div class="hito">
+          <span class="fecha">21 / 09 / 2024</span>
+          <h3>Las primeras flores 🌼</h3>
+          <p>Te di tus primeras flores… y ahí empezaste a sentir algo por mí. La mejor inversión de mi vida.</p>
+        </div>
+        <div class="hito destacado">
+          <span class="fecha">05 / 05 / 2025</span>
+          <h3>Empezamos a ser novios ❤️</h3>
+          <p>La fecha que cambió todo. Oficialmente empezamos a escribir esta historia juntos.</p>
+        </div>
+        <div class="hito">
+          <span class="fecha">06 / 06 / 2025</span>
+          <h3>Nuestro primer beso 💋</h3>
+          <p>Un mes después, ese beso que todavía se me reinicia el corazón solo de pensarlo.</p>
+        </div>
+        <div class="hito">
+          <span class="fecha">21 / 09 / 2025</span>
+          <h3>El primer ramo de girasoles 🌻</h3>
+          <p>Un año después de las primeras flores, te llevé girasoles… porque vos sos la luz de todo.</p>
+        </div>
+        <div class="hito">
+          <span class="fecha">San Valentín &amp; tu cumpleaños</span>
+          <h3>Ramos y anillos de oro 💍</h3>
+          <p>Ramos para celebrarte, y anillos de oro porque mi amor por vos no es de fantasía.</p>
+          <img src="media/foto20.jpg" alt="El anillo" class="foto-hito" id="fotoAnillo">
+        </div>
+      </div>
+    </section>
+
+    <!-- RASCA Y DESCUBRE -->
+    <section class="seccion reveal">
+      <h2 class="titulo-seccion">Rascá con el dedo ✨</h2>
+      <p class="texto-centro suave">Raspá cada tarjeta para descubrir un recuerdo nuestro</p>
+      <div class="progreso-texto" id="progresoRasca">Descubiertas: 0 / 6</div>
+      <div class="grilla-rasca" id="grillaRasca"></div>
+      <div id="premioRasca" class="premio oculto">
+        <p>🎉 ¡Descubriste todos los recuerdos! 🎉</p>
+        <p class="grande-script">Ojalá el 2027 nos dé infinitos más…</p>
+        <button class="btn-dorado" id="btnIrFinal">Ver tu sorpresa final 🎆</button>
+      </div>
+    </section>
+
+    <!-- RULETA -->
+    <section class="seccion reveal">
+      <h2 class="titulo-seccion">La ruleta de nuestro 2027 🎡</h2>
+      <p class="texto-centro suave">Girala y descubrí lo que te debo (o lo que vamos a vivir)</p>
+      <div class="ruleta-wrap">
+        <div class="flecha">▼</div>
+        <div class="ruleta" id="ruleta"></div>
+        <div class="centro-ruleta">🌻</div>
+      </div>
+      <button class="btn-dorado" id="btnGirar">Girar la ruleta 💛</button>
+      <div id="resultadoRuleta" class="resultado-ruleta"></div>
+    </section>
+
+    <!-- BONOS -->
+    <section class="seccion reveal">
+      <h2 class="titulo-seccion">Bonos de amor 🎟️</h2>
+      <p class="texto-centro suave">Cupones válidos todo el 2027 (y sin vencimiento, como mi amor)<br>Tocá “Canjear” y después me los reclamás en persona 😉</p>
+      <div class="filtros-bonos" id="filtrosBonos">
+        <button class="filtro activo" data-f="todos">Todos</button>
+        <button class="filtro" data-f="romantico">💛 Besos, abrazos y amor</button>
+        <button class="filtro" data-f="planes">🌻 Planes para el 2027</button>
+        <button class="filtro" data-f="picante">🔥 Picantes</button>
+      </div>
+      <div class="grilla-bonos" id="grillaBonos"></div>
+      <button class="btn-reset" id="btnResetBonos">Restablecer todos los bonos</button>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="seccion reveal">
+      <h2 class="titulo-seccion">Nosotros dos 📸</h2>
+      <p class="texto-centro suave">Tocá una foto o un video para verlo más grande</p>
+      <div class="grilla-galeria" id="grillaGaleria"></div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="seccion final" id="final">
+      <canvas id="fuegos"></canvas>
+      <div class="final-contenido reveal">
+        <p class="etiqueta">🎆 Bienvenidos a 2027 🎆</p>
+        <h2 class="grande-script">Mi Yuli, mi princesita</h2>
+        <p class="carta">
+          Gracias por este 2026, por cada salida, cada selfie de madrugada, cada abrazo.<br><br>
+          Me encanta que la historia empezara con flores y siga con ramos de girasoles,
+          con anillos de oro y con mil ganas de vos.<br><br>
+          Que el año que viene te traiga salud, risas y todo lo que sueñes…
+          y que a mí me siga encontrando al lado tuyo, amándote como te merecés.<br><br>
+          <strong>Te amo, mi mor. Feliz año nuevo, mi corazón.</strong>
+        </p>
+        <p class="firma" id="firmaTexto">— Tu novio 💛</p>
+        <button class="btn-dorado" id="btnFuegos">Lanzar más fuegos artificiales 🎆</button>
+      </div>
+    </section>
+
+    <footer class="footer">Hecho a mano (y con mucho amor) solo para vos 🌻</footer>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal oculto" id="modal">
+    <span class="cerrar" id="cerrarModal">✕</span>
+    <div class="modal-contenido" id="modalContenido"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
